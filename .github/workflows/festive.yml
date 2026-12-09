@@ -1,0 +1,20 @@
+name: Pine Forest Evening c
+on:
+  schedule:
+    - cron: '0 18 * * *'
+  workflow_dispatch:
+
+jobs:
+  evening:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Pine forest greeting (c)
+        run: |
+          echo '🌲 Guildmas c: pine forest evening'
+          echo 'Date: '$(date '+%Y-%m-%d %H:%M %Z')
+          echo 'The pine trees light up one by one:'
+          echo '   *       *       *'
+          echo '  ***     ***     ***'
+          echo ' *****   *****   *****'
+          echo 'Honey gingerbread is ready at the pine forest post office.'
+          echo 'Ring the village bell and the lights will answer.'
